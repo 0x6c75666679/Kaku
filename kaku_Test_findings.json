@@ -1,0 +1,112 @@
+[
+  {
+    "id": "gaxhb4",
+    "ts": "2026-03-08T09:00:01.429405",
+    "severity": "HIGH",
+    "module": "IAM",
+    "title": "No IAM account password policy",
+    "detail": "Configure a strong password policy for all IAM users.",
+    "resource": "IAM",
+    "profile": "Test"
+  },
+  {
+    "id": "fbkpsv",
+    "ts": "2026-03-08T09:00:13.576513",
+    "severity": "LOW",
+    "module": "S3",
+    "title": "S3 access logging disabled: cg-secrets-bucket-cgid9e4509eg4j",
+    "detail": "Enable S3 access logging for audit trails.",
+    "resource": "cg-secrets-bucket-cgid9e4509eg4j",
+    "profile": "Test"
+  },
+  {
+    "id": "qx9rya",
+    "ts": "2026-03-08T09:00:13.577598",
+    "severity": "CRITICAL",
+    "module": "S3",
+    "title": "Public S3 bucket: elasticbeanstalk-us-east-1-450439958552",
+    "detail": "Public access block disabled or public ACL detected.",
+    "resource": "elasticbeanstalk-us-east-1-450439958552",
+    "profile": "Test"
+  },
+  {
+    "id": "kj1vgw",
+    "ts": "2026-03-08T09:00:13.587717",
+    "severity": "LOW",
+    "module": "S3",
+    "title": "S3 access logging disabled: elasticbeanstalk-us-east-1-450439958552",
+    "detail": "Enable S3 access logging for audit trails.",
+    "resource": "elasticbeanstalk-us-east-1-450439958552",
+    "profile": "Test"
+  },
+  {
+    "id": "0gyob4",
+    "ts": "2026-03-08T09:00:27.847191",
+    "severity": "MEDIUM",
+    "module": "LAMBDA",
+    "title": "Lambda function with 1 env vars: cloudgoat-secrets-lambda-cgid9e4509eg4j",
+    "detail": "Environment variables may contain secrets, keys, or credentials.",
+    "resource": "arn:aws:lambda:us-east-1:450439958552:function:cloudgoat-secrets-lambda-cgid9e4509eg4j",
+    "profile": "Test"
+  },
+  {
+    "id": "vrhawe",
+    "ts": "2026-03-08T09:00:31.133851",
+    "severity": "LOW",
+    "module": "NETWORK",
+    "title": "Default VPC in use: vpc-02415b0306a233877",
+    "detail": "Default VPCs have broad defaults. Use custom VPCs for production.",
+    "resource": "vpc-02415b0306a233877",
+    "profile": "Test"
+  },
+  {
+    "id": "7xmleh",
+    "ts": "2026-03-08T09:00:39.203429",
+    "severity": "LOW",
+    "module": "NETWORK",
+    "title": "Default VPC in use: vpc-02415b0306a233877",
+    "detail": "Default VPCs have broad defaults. Use custom VPCs for production.",
+    "resource": "vpc-02415b0306a233877",
+    "profile": "Test"
+  },
+  {
+    "id": "rw0pz3",
+    "ts": "2026-03-08T09:00:46.962331",
+    "severity": "MEDIUM",
+    "module": "SECRETS",
+    "title": "1 secrets without automatic rotation",
+    "detail": "Secrets without rotation: cg-secret-cgid9e4509eg4j",
+    "resource": "SecretsManager",
+    "profile": "Test"
+  },
+  {
+    "id": "xf5wgz",
+    "ts": "2026-03-08T09:01:10.923991",
+    "severity": "CRITICAL",
+    "module": "CLOUDTRAIL",
+    "title": "No CloudTrail trails configured",
+    "detail": "All API activity is unlogged \u2014 impossible to detect intrusions.",
+    "resource": "AWS Account",
+    "profile": "Test"
+  },
+  {
+    "id": "rkkoxi",
+    "ts": "2026-03-08T09:01:16.756293",
+    "severity": "CRITICAL",
+    "module": "CLOUDTRAIL",
+    "title": "No CloudTrail trails configured",
+    "detail": "All API activity is unlogged \u2014 impossible to detect intrusions.",
+    "resource": "AWS Account",
+    "profile": "Test"
+  },
+  {
+    "id": "em7n48",
+    "ts": "2026-03-08T09:01:23.808132",
+    "severity": "HIGH",
+    "module": "CLOUDWATCH",
+    "title": "AWS Config not enabled",
+    "detail": "AWS Config provides resource inventory and compliance tracking.",
+    "resource": "us-east-1",
+    "profile": "Test"
+  }
+]
